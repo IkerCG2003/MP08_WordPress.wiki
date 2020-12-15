@@ -14,7 +14,7 @@ Una vez descargado, lo iniciamos. Tendremos que seleccionar los componentes que 
 
 Una vez añadidas las funciones, tendremos que seleccionar la ruta donde queramos que se instale. Se nos instalará en el disco C:.
 
-![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/2.%20Ruta%20instalaci%C3%B3n.PNG
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/2.%20Ruta%20instalaci%C3%B3n.PNG)
 
 Después seleccionamos el idioma, nosotros lo pondremos en inglés, porque es el que mas manejamos.
 
@@ -38,7 +38,9 @@ Se nos descargará una carpeta comprimida, la ponemos en el escritorio y la desc
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/8.%20comprimir%20y%20descomprimir%20y%20cambiar%20nombre.PNG)
 
-Ahora tenemos que poner 
+Lo que tenemos que hacer es cambiar el nombre de la carpeta descomprimida a blog_travel (por ejemplo) y la ponemos en la siguiente ruta: C:>wordpress>htdocs.
+
+
 
 
 

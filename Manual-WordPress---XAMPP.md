@@ -1,6 +1,8 @@
-**_Hola buenas, os voy a explicar como instalar WordPress en local_**
+# **_Hola buenas, os voy a explicar como instalar WordPress en local_**
 
-Esta instalación está hecha en Windows 10.
+## Esta instalación está hecha en Windows 10.
+
+### Instalación XAMPP
 
 Lo primero que tenemos que saber sobre WordPress son los requisitos necesarios para poder utilizar esta aplicación. WordPress necesita una serie de aplicaciones externas para funcionar, estas aplicaciones son: PHP, MySQL y HTTPS. Otra opción es utilizar XAMPP, que incluye estas tres en uno. Nosotros hemos optado por utilizar XAMPP. Para descargar XAMPP iremos a la página oficial de la descarga: https://www.apachefriends.org/es/download.html
 
@@ -12,7 +14,7 @@ Una vez descargado, lo iniciamos. Tendremos que seleccionar los componentes que 
 
 Una vez añadidas las funciones, tendremos que seleccionar la ruta donde queramos que se instale. Se nos instalará en el disco C:.
 
-![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/2.%20Ruta%20instalaci%C3%B3n.PNG)
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/2.%20Ruta%20instalaci%C3%B3n.PNG
 
 Después seleccionamos el idioma, nosotros lo pondremos en inglés, porque es el que mas manejamos.
 
@@ -23,3 +25,54 @@ En la siguiente pestaña nos darán la opción de instalar BITNAMI para mejorar 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/4.%20Aplicaciones%20Externas.PNG)
 
 Y empezará la instalación
+
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/5.%20Instalando....PNG)
+
+### Instalación WordPress
+
+Ahora vamos a descargar WordPress. Para descargarlo vamos a la página web de WordPress y descargamos la versión más reciente (a día de hoy es la 5.6).
+
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/17.%20descargar%20wordpress.png)
+
+Se nos descargará una carpeta comprimida, la ponemos en el escritorio y la descomprimimos. 
+
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/8.%20comprimir%20y%20descomprimir%20y%20cambiar%20nombre.PNG)
+
+Ahora tenemos que poner 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

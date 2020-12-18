@@ -67,7 +67,11 @@ Una vez rellenados los campos, empezará la instalación.
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/13.%20le%20damos%20a%20instalar.png)
 
-Y clicamos en envía. Nos enviará a una pestaña donde tendremos que ejecutar
+Y clicamos en "Envía". Nos enviará a una pestaña donde tendremos que ejecutar una instalación. 
+
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/13.%20le%20damos%20a%20instalar.png)
+
+
 
 
 

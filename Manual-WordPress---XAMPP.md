@@ -38,8 +38,13 @@ Se nos descargará una carpeta comprimida, la ponemos en el escritorio y la desc
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/8.%20comprimir%20y%20descomprimir%20y%20cambiar%20nombre.PNG)
 
-Lo que tenemos que hacer es cambiar el nombre de la carpeta descomprimida a blog_travel (por ejemplo) y la ponemos en la siguiente ruta: C:>wordpress>htdocs.
+Lo que tenemos que hacer es cambiar el nombre de la carpeta descomprimida a "blog_travel" (por ejemplo) y la ponemos en la siguiente ruta: C:>XAMPP>htdocs.
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/9.%20ponemos%20el%20archivo%20descomprimido%20en%20esa%20ruta.PNG)
+
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/foto.png)
+
+En las capturas podemos ver la ruta y carpeta llamada "blog_travel" dentro.
 
 
 

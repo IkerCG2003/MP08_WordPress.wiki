@@ -28,6 +28,10 @@ Y empezará la instalación
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/5.%20Instalando....PNG)
 
+Una vez descargado, iniciamos MySQL y Apache. Para hacerlo clicamos en "Start".
+
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/6.%20iniciar%20apache%20y%20sql.PNG)
+
 ### Instalación WordPress
 
 Ahora vamos a descargar WordPress. Para descargarlo vamos a la página web de WordPress y descargamos la versión más reciente (a día de hoy es la 5.6).
@@ -46,10 +50,16 @@ Lo que tenemos que hacer es cambiar el nombre de la carpeta descomprimida a "blo
 
 En las capturas podemos ver la ruta y carpeta llamada "blog_travel" dentro.
 
+### Configuración WordPress
+Ahora, lo que tenemos que hacer es ir a cualquier navegador y buscar: localhost/blog_travel (en mi caso, ya que mi carpeta se llama así).
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/10.%20en%20el%20navegador%20buscamos%20lo%20siguiente.png)
 
+Una vez puesta la dirección anterior, nos redirige a la pestaña de configuración de WordPress, en la que tenemos que cumplir con una serie de pasos para poder acceder a nuestro sitio. **Esta configuración esta configurada desde nuestra perspectiva, es decir, con nuestros datos**.
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/11.%20deber%C3%ADa%20de%20salirnos%20esto.png) 
 
+Ahora tendremos que ponerle un nombre a la base de datos, un nombre de usuario, el anfitrión  de la base de datos y el prefijo de la tabla. El prefijo es con lo que empezará la tabla. **Ejemplo: _wp_nombredelatabla_**.
 
 
 

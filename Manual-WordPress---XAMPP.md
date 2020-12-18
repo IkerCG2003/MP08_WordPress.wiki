@@ -61,9 +61,7 @@ Una vez puesta la dirección anterior, nos redirige a la pestaña de configuraci
 
 Ahora tendremos que ponerle un nombre a la base de datos, un nombre de usuario, el anfitrión  de la base de datos y el prefijo de la tabla. El prefijo es con lo que empezará la tabla. **Ejemplo: _wp_nombredelatabla_**.
 
-
-
-
+![](https://github.com/IkerCG2003/MP08_WordPress/upload)
 
 
 

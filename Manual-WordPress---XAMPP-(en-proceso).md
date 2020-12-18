@@ -42,13 +42,13 @@ Se nos descargará una carpeta comprimida, la ponemos en el escritorio y la desc
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/8.%20comprimir%20y%20descomprimir%20y%20cambiar%20nombre.PNG)
 
-Lo que tenemos que hacer es cambiar el nombre de la carpeta descomprimida a "blog_travel" (por ejemplo) y la ponemos en la siguiente ruta: C:>XAMPP>htdocs.
+Lo que tenemos que hacer es cambiar el nombre de la carpeta descomprimida a "m8wordpress" (por ejemplo) y la ponemos en la siguiente ruta: C:>XAMPP>htdocs.
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/9.%20ponemos%20el%20archivo%20descomprimido%20en%20esa%20ruta.PNG)
 
-![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/foto.png)
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/m8wordpress.png)
 
-En las capturas podemos ver la ruta y carpeta llamada "blog_travel" dentro.
+En las capturas podemos ver la ruta y carpeta llamada "m8wordpress" dentro.
 
 ### Configuración WordPress
 Ahora, lo que tenemos que hacer es ir a cualquier navegador y buscar: localhost/blog_travel (en mi caso, ya que mi carpeta se llama así).
@@ -61,12 +61,13 @@ Una vez puesta la dirección anterior, nos redirige a la pestaña de configuraci
 
 Ahora tendremos que ponerle un nombre a la base de datos, un nombre de usuario, el anfitrión  de la base de datos y el prefijo de la tabla. El prefijo es con lo que empezará la tabla. **Ejemplo: _wp_nombredelatabla_**.
 
-![](https://github.com/IkerCG2003/MP08_WordPress/upload)
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/12.%20en%20mi%20caso%20lo%20relleno%20as%C3%AD.png)
 
+Una vez rellenados los campos, empezará la instalación.
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/13.%20le%20damos%20a%20instalar.png)
 
-
-
+Y clicamos en envía. Nos enviará a una pestaña donde tendremos que ejecutar
 
 
 

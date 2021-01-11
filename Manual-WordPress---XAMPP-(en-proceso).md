@@ -75,6 +75,10 @@ Y clicamos en "Envía". Nos enviará a una pestaña donde tendremos que ejecutar
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/13.%20le%20damos%20a%20instalar.png)
 
+Una vez instalado, tenemos que  ponerle nombre a la base de datos, un nombre de usuario y una contraseña y el correo electrónico para poder acceder a ella. **Esta relleno con nuestros datos**
+
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/Captura2-basedatos.PNG)
+
 
 
 

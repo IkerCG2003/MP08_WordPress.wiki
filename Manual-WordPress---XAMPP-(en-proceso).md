@@ -51,6 +51,10 @@ Lo que tenemos que hacer es cambiar el nombre de la carpeta descomprimida a "m8w
 En las capturas podemos ver la ruta y carpeta llamada "m8wordpress" dentro.
 
 ### Configuración WordPress
+Para poder hacer esto debemos entrar en: localhost/phpmyadmin, clicaremos en crear tabla, le ponemos un nombre, en nuestro se llamará "blog_travel".
+
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/captura1-phpmyadmin.PNG)
+
 Ahora, lo que tenemos que hacer es ir a cualquier navegador y buscar: localhost/blog_travel (en mi caso, ya que mi carpeta se llama así).
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/10.%20en%20el%20navegador%20buscamos%20lo%20siguiente.png)
@@ -70,6 +74,7 @@ Una vez rellenados los campos, empezará la instalación.
 Y clicamos en "Envía". Nos enviará a una pestaña donde tendremos que ejecutar una instalación. 
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/13.%20le%20damos%20a%20instalar.png)
+
 
 
 

@@ -112,6 +112,7 @@ Y ya se habría instalado.
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/phpmyadmin.PNG)
 
 **Role** : Son las cosas que puede hacer cada usuario según su función. WordPress tiene 5 roles con funciones diferentes.
+
 Super Admin --> Quien cuenta con acceso a la característica de administración de la red de blogs completa. (Referencia: Crear una red -en inglés).
 
 Administrador --> Quien tiene acceso a todas las características de administración de un sitio en particular.

@@ -113,10 +113,15 @@ Y ya se habría instalado.
 
 **Role** : Son las cosas que puede hacer cada usuario según su función. WordPress tiene 5 roles con funciones diferentes.
 Super Admin --> Quien cuenta con acceso a la característica de administración de la red de blogs completa. (Referencia: Crear una red -en inglés).
+
 Administrador --> Quien tiene acceso a todas las características de administración de un sitio en particular.
+
 Editor --> Quien puede publicar y editar entradas, propias y de otros usuarios.
+
 Autor --> Quien puede publicar y editar sus propias entradas.
+
 Colaborador --> Quien puede escribir y editar sus propias entradas pero no publicarlas.
+
 Subscriptor --> Quien solamente puede editar su perfil.
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/roles.jpg)

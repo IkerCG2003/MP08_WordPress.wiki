@@ -79,7 +79,13 @@ Una vez instalado, tenemos que  ponerle nombre a la base de datos, un nombre de 
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/Captura2-basedatos.PNG)
 
+Para comprobar que se ha creado, vamos a cualquier navegador y ponemos: localhost/blog_travel. Podremos editarla y ponerle una categoría.
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/Captura.PNG)
+
+Y ya se habría instalado.
+
+### GLOSARIO
 
 
 

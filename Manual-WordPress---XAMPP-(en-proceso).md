@@ -87,25 +87,43 @@ Y ya se habría instalado.
 
 ### GLOSARIO
 
+**Front End**: El front end es directamente lo que el usuario ve de tu web cuando entra en www.tuweb.com
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/front%20end.jpg)
 
+**Back End** : El back end sería el panel de mandos de tu nave, desde donde controlas lo que quieres mostrar en tu web.
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/back%20end.jpg)
 
+**DataBase** : Conjunto de datos en una estructura coherente y accesibles de la página web, de modo que cualquiera de estos datos puede ser extraída del conjunto y actualizada, sin afectar ni la estructura del conjunto ni los otros datos.
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/base%20datos.png)
 
+**Htdocs** : Es la carpeta que se crea cuando instalamos xampp en el directorio C:/xampp, es donde se guarde la información de nuestra web.
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/htdocs.PNG)
 
+**php** : Lenguaje de programación que utiliza WordPress.
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/php.png)
 
+**PhpMyAdmin** : Es una herramienta de administración. Aquí es donde crearemos las bases de datos de WordPress.
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/phpmyadmin.PNG)
 
+**Role** : Son las cosas que puede hacer cada usuario según su función. WordPress tiene 5 roles con funciones diferentes.
+Super Admin --> Quien cuenta con acceso a la característica de administración de la red de blogs completa. (Referencia: Crear una red -en inglés).
+Administrador --> Quien tiene acceso a todas las características de administración de un sitio en particular.
+Editor --> Quien puede publicar y editar entradas, propias y de otros usuarios.
+Autor --> Quien puede publicar y editar sus propias entradas.
+Colaborador --> Quien puede escribir y editar sus propias entradas pero no publicarlas.
+Subscriptor --> Quien solamente puede editar su perfil.
 
+![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/roles.jpg)
 
+**Web Server** : Es un servidor que guarda HTML.
 
-
-
-
-
+**Widget** : Un widget es una aplicación que de normal está abierta en el escritorio que te facilita su uso
 
 
 

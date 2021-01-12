@@ -59,7 +59,7 @@ Ahora, lo que tenemos que hacer es ir a cualquier navegador y buscar: localhost/
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/10.%20en%20el%20navegador%20buscamos%20lo%20siguiente.png)
 
-Una vez puesta la dirección anterior, nos redirige a la pestaña de configuración de WordPress, en la que tenemos que cumplir con una serie de pasos para poder acceder a nuestro sitio. **Esta configuración esta configurada desde nuestra perspectiva, es decir, con nuestros datos**.
+Una vez puesta la dirección anterior, nos redirige a la pestaña de configuración de WordPress, en la que tenemos que cumplir con una serie de pasos para poder acceder a nuestro sitio. **Esto está configurado desde nuestra perspectiva, es decir, con nuestros datos**.
 
 ![](https://github.com/IkerCG2003/MP08_WordPress/blob/main/11.%20deber%C3%ADa%20de%20salirnos%20esto.png) 
 
